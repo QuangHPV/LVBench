@@ -164,3 +164,4 @@ cython_debug/
 *.json
 .DS_Store
 result.json
+scripts/videos/
